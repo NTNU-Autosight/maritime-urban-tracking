@@ -66,4 +66,17 @@ To read more details about the dataset:
 1. Read more details in [this README.md](documentation/README.md)
 
 ## Citations
-If you find the dataset useful in your research, please cite our paper. We will add a suggestion of how to cite the paper here once it is published. 
+If you find the dataset useful in your research, please cite our paper. 
+```
+@article{dalhaug2026maritime,
+  title={Maritime urban tracking dataset in harbor environment},
+  author={Dalhaug, Nicholas and Nyg{\aa}rd, Trym Anthonsen and Hinostroza, Miguel and Flemmen, Henrik Dobbe and Martens, Emil and Stahl, Annette and Mester, Rudolf and Brekke, Edmund F{\o}rland},
+  journal={Scientific Data},
+  volume={13},
+  number={1},
+  pages={818},
+  year={2026},
+  publisher={Nature Publishing Group UK London}
+}
+```
+
